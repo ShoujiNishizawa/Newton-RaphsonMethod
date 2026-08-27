@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Newton-RaphsonMethod/Newton-RaphsonMethod.vcxproj" Id="52ebfaa6-88de-4b92-8299-08acf96bbd44" />
+</Solution>
